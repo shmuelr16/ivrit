@@ -4,6 +4,11 @@
 
 <h1 align="center">עִבְרִית (Ivrit)</h1>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+  <img src="https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="Platforms">
+</p>
+
 > שפת תכנות/סימון **בעברית** שמתקמפלת ל-HTML ו-CSS נקיים, ממוקדת RTL מראש.
 
 כותבים בעברית — תגים, מאפיינים, משתנים, לולאות ו-CSS — ומקבלים קובץ HTML יחיד,
